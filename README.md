@@ -1,0 +1,2 @@
+- [日本語](/Manuals/README-ja.md)
+- [English](/Manuals/README-en.md)
